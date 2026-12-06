@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-05 16:55:02",
-  "temp_f": 72.7,
-  "humidity": 37.5,
+  "timestamp": "2026-12-05 17:00:01",
+  "temp_f": 72.5,
+  "humidity": 37.8,
   "aqi": 3.0,
-  "eco2": 803.0,
-  "tvoc": 306.0,
+  "eco2": 802.0,
+  "tvoc": 303.0,
   "mq_raw": 41.0,
   "smoke": "NORMAL"
 }
