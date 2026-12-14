@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-13 16:00:01",
-  "temp_f": 71.6,
-  "humidity": 35.3,
+  "timestamp": "2026-12-13 16:05:01",
+  "temp_f": 71.4,
+  "humidity": 35.4,
   "aqi": 2.0,
-  "eco2": 537.0,
+  "eco2": 538.0,
   "tvoc": 93.0,
   "mq_raw": 23.0,
   "smoke": "NORMAL"
