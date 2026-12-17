@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-16 21:50:01",
-  "temp_f": 43.08,
-  "humidity": 86.9,
+  "timestamp": "2026-12-16 21:55:01",
+  "temp_f": 42.9,
+  "humidity": 87.1,
   "light": 187.0,
   "state": "DARK",
   "rain": "Rain detected",
